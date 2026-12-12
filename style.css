@@ -1,0 +1,34 @@
+*{box-sizing:border-box}html,body{margin:0;background:#10160e;color:#f2e8cf;font-family:Georgia,'Times New Roman',serif}
+body{background:radial-gradient(1100px 600px at 30% -10%,#2c4423 0,#16220f 55%,#0c120a 100%);min-height:100vh}
+header{display:flex;justify-content:space-between;align-items:center;padding:10px 22px 6px}
+.brand{display:flex;gap:14px;align-items:center}.crest{font-size:44px;color:#d9a441;text-shadow:0 2px 10px #000}
+h1{margin:0;font-size:30px;letter-spacing:3px;color:#f6df9e;text-shadow:0 2px 0 #5a3d0e,0 4px 14px #000}
+.brand p{margin:2px 0 0;font-style:italic;color:#b9c99a;font-size:14px}
+.headstats{display:flex;gap:10px;font-family:ui-monospace,Menlo,monospace;font-size:13px}
+.headstats span{background:#1d2b16;border:1px solid #a97f2f;border-radius:20px;padding:6px 14px;color:#f6df9e}
+main{display:flex;gap:16px;padding:6px 22px;align-items:flex-start}
+.stage{position:relative;flex:0 0 auto}
+canvas#game{display:block;border:3px solid #a97f2f;border-radius:12px;box-shadow:0 18px 50px rgba(0,0,0,.65),inset 0 0 0 2px #3a2a0c;background:#20301a}
+#banner{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:rgba(10,16,7,.72);border-radius:12px;padding:30px}
+#banner.hidden{display:none}
+#banner h2{font-size:44px;letter-spacing:2px;color:#f6df9e;margin:0 0 10px;text-shadow:0 3px 16px #000}
+#banner p{font-size:19px;line-height:1.55;color:#e9dcb8;max-width:620px;margin:4px 0}
+#banner .cta{margin-top:16px;font-family:ui-monospace,monospace;background:#a97f2f;color:#1c1405;padding:10px 22px;border-radius:24px;font-weight:700}
+aside{flex:1;display:flex;flex-direction:column;gap:12px;min-width:320px}
+.card{background:linear-gradient(160deg,#22351a,#16220f);border:1px solid #a97f2f;border-radius:12px;padding:14px 18px;box-shadow:0 10px 28px rgba(0,0,0,.5)}
+.card h2{margin:0 0 6px;font-size:23px;color:#f6df9e;letter-spacing:1px}
+.card h3{margin:0 0 8px;font-size:13px;letter-spacing:2px;color:#d9a441;font-family:ui-monospace,monospace}
+#objective{margin:0 0 10px;font-size:15px;line-height:1.45;color:#d8e2bd}
+.row{display:flex;justify-content:space-between;align-items:center;padding:3px 0;font-size:16px}
+.row.big{font-size:26px}#hearts{color:#e56b5d;letter-spacing:4px;text-shadow:0 2px 8px #000}
+#timer{font-family:ui-monospace,monospace;color:#f6df9e}
+.barlabel{display:flex;justify-content:space-between;font-family:ui-monospace,monospace;font-size:11px;letter-spacing:1px;color:#b9c99a;margin-top:9px}
+.bar{height:10px;background:#0e160a;border:1px solid #5d7a43;border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#7fb069,#cfe08a);transition:width .12s}
+.bar.gold i{background:linear-gradient(90deg,#a97f2f,#f6df9e)}
+#minimap{display:block;margin:0 auto;background:#0e160a;border:1px solid #5d7a43;border-radius:8px}
+.legend{text-align:center;margin:8px 0 0;font-size:13px;color:#b9c99a}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin:0 4px 0 10px}
+.dot.you{background:#fff}.dot.key{background:#f6c453}.dot.gate{background:#7fd4a8}.dot.warden{background:#e56b5d}
+.controls p{margin:0;font-size:14.5px;line-height:1.65;color:#d8e2bd}.controls b{color:#f6df9e}
+footer{padding:2px 22px 12px;font-style:italic;color:#93a878;font-size:13.5px}

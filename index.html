@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THE BRASS HEDGEROW — a clockwork garden maze</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+  <div class="brand"><span class="crest">❦</span><div><h1>THE BRASS HEDGEROW</h1><p>nine clockwork gardens · seed-keys · beetle wardens · one way out</p></div></div>
+  <div class="headstats"><span id="hScore">SCORE 0</span><span id="hBest">BEST 0</span><span id="hSound">SOUND OFF [Q]</span></div>
+</header>
+<main>
+  <section class="stage"><canvas id="game" width="872" height="624"></canvas>
+    <div id="banner" class="hidden"></div>
+  </section>
+  <aside>
+    <div class="card objective"><h2 id="lvlName">I. The Seedling Court</h2>
+      <p id="objective">Gather every brass seed-key, then slip through the garden gate. Beetle wardens patrol the rows — do not let them touch you.</p>
+      <div class="row big"><span id="hearts">♥♥♥</span><span id="timer">2:30</span></div>
+      <div class="row"><span>🗝 Seed-keys</span><b id="keys">0 / 2</b></div>
+      <div class="row"><span>✿ Pollen</span><b id="pollen">0 / 14</b></div>
+      <div class="row"><span>◉ Garden</span><b id="garden">1 / 9</b></div>
+      <div class="barlabel"><span>SPRINT STAMINA [Shift]</span></div><div class="bar"><i id="stamina"></i></div>
+      <div class="barlabel"><span>LANTERN PULSE [Space]</span><span id="pulseCd">ready</span></div><div class="bar gold"><i id="pulse"></i></div>
+    </div>
+    <div class="card"><h3>FIELD MAP — discovered rows</h3><canvas id="minimap" width="300" height="196"></canvas>
+      <p class="legend"><i class="dot you"></i>you <i class="dot key"></i>seed-key <i class="dot gate"></i>gate <i class="dot warden"></i>warden</p></div>
+    <div class="card controls"><h3>CONTROLS</h3>
+      <p><b>←↑↓→ / WASD</b> walk the rows<br><b>Shift</b> sprint · <b>Space</b> lantern pulse (reveals keys)<br>
+      <b>M</b> drop a chalk marker · <b>P</b> pause · <b>R</b> restart garden<br>
+      <b>Enter</b> next garden · <b>Q</b> sound on/off · <b>1–9</b> revisit unlocked garden</p></div>
+  </aside>
+</main>
+<footer>Original game, built for offline play. Every garden is generated from a fixed seed and proven solvable before you enter. Collect pollen for score; finish fast for the time bonus.</footer>
+<script src="maze.js"></script><script src="game.js"></script>
+</body></html>
