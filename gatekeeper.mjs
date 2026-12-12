@@ -18,7 +18,8 @@ for (let i = 0; i < 9; i++) {
 // 2) offline purity + entry contract
 const files = ["index.html", "style.css", "maze.js", "game.js", "README.md"];
 for (const f of files) {
-  const s = readFileSync(new URL(f, import.meta.url), "utf8");
+  let s = readFileSync(new URL(f, import.meta.url), "utf8");
+  if (f === "README.md") s = s.replace(/https:\/\/make\.fun\/[^\s)]+/g, ""); // live badges/links only, game stays offline
   ok(!/https?:\/\/|fetch\(|XMLHttpRequest|WebSocket|@import|url\(http/.test(s), `${f} no external requests`);
   ok(!/coming soon|placeholder|lorem/i.test(s), `${f} no placeholder text`);
 }

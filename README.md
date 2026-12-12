@@ -1,5 +1,11 @@
 # THE BRASS HEDGEROW — a clockwork garden maze
 
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/HasanAsgap/the-brass-hedgerow/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/HasanAsgap/the-brass-hedgerow/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+
+Built for make.fun's [Make the best maze game](https://make.fun/bounty/best-maze-game-20261212-1200) bounty.
+
 Nine clockwork gardens, brass seed-keys, beetle wardens, one way out.
 An original, fully offline browser maze game: no network, no CDNs, no build step.
 
