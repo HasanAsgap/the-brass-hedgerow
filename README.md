@@ -44,10 +44,10 @@ you spend it matters.
 
 ## How to run
 
-Open `index.html` in a desktop browser (1280×800 or larger), or serve this
-folder statically. Everything ships inside the entry: `index.html`,
-`style.css`, `maze.js` (deterministic generation + solvability),
-`game.js` (play, rendering, wardens, audio). Screenshots live in
+Open `game/index.html` in a desktop browser (1280×800 or larger), or serve this
+folder statically. Everything ships inside the entry: `game/index.html`, `game/style.css`, `game/maze.js` (deterministic
+generation + solvability), `game/game.js` (play, rendering, wardens,
+audio), and `main.ts` (the hand-in program that emits the dossier). Screenshots live in
 `screenshots/`. `node gatekeeper.mjs` re-proves every garden solvable,
 every key and warden reachable, offline purity, and size limits.
 

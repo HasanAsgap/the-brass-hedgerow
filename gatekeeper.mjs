@@ -2,7 +2,7 @@
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { createRequire } from "node:module";
 const require = createRequire(import.meta.url);
-const MazeCore = require("./maze.js");
+const MazeCore = require("./game/maze.js");
 let fail = 0;
 const ok = (c, m) => { console.log((c ? "PASS " : "FAIL ") + m); if (!c) fail++; };
 // 1) every garden solvable: start -> each key -> gate, wardens & pollen reachable
@@ -16,16 +16,16 @@ for (let i = 0; i < 9; i++) {
   ok(JSON.stringify(again.grid) === JSON.stringify(M.grid), `garden ${i + 1} deterministic`);
 }
 // 2) offline purity + entry contract
-const files = ["index.html", "style.css", "maze.js", "game.js", "README.md"];
+const files = ["game/index.html", "game/style.css", "game/maze.js", "game/game.js", "README.md", "main.ts"];
 for (const f of files) {
   let s = readFileSync(new URL(f, import.meta.url), "utf8");
   if (f === "README.md") s = s.replace(/https:\/\/make\.fun\/[^\s)]+/g, ""); // live badges/links only, game stays offline
   ok(!/https?:\/\/|fetch\(|XMLHttpRequest|WebSocket|@import|url\(http/.test(s), `${f} no external requests`);
   ok(!/coming soon|placeholder|lorem/i.test(s), `${f} no placeholder text`);
 }
-const html = readFileSync(new URL("index.html", import.meta.url), "utf8");
+const html = readFileSync(new URL("game/index.html", import.meta.url), "utf8");
 ok(html.includes('src="game.js"') && html.includes('src="maze.js"') && html.includes('href="style.css"'), "index.html wires local assets, relative paths");
-const game = readFileSync(new URL("game.js", import.meta.url), "utf8");
+const game = readFileSync(new URL("game/game.js", import.meta.url), "utf8");
 for (const feat of ["winLevel", "hurt(", "pulseCd", "markers", "drawMinimap", "wardenStep", "stamina"])
   ok(game.includes(feat), `game.js implements ${feat}`);
 // 3) size / file limits (<20MB, <=100 files, no file >10MB) + 4 screenshots
